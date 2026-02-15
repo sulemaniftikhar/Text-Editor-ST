@@ -11,6 +11,8 @@
   - Create, update, delete files.
   - Import files from your PC.
 
+---
+
 - **Text Processing Capabilities**
   - Term Frequency-Inverse Document Frequency (**TF-IDF**).
   - Pointwise Mutual Information (**PMI**).
