@@ -42,6 +42,6 @@ For detailed instructions, usage guidelines, and a comprehensive feature report,
 
 ## QA Testing Team
 * Usman Naeem
-* Suleman Iftikhar
+* Muhammad Suleman
 
 *Note: All White-Box testing, CFGs, Cyclomatic Complexity, and JUnit test coverage details can be found in the attached PDF report.*
